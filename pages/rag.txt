@@ -1,0 +1,4 @@
+RAG stands for retrieval-augmented generation.
+
+You search a document store first, then ask a model to answer using those snippets.
+It is useful when answers should stay close to a known corpus.

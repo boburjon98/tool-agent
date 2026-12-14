@@ -1,0 +1,4 @@
+Transformers are a neural network family that use attention over sequences.
+
+They underpin many modern language and vision models.
+For learning, start with encoder-only or decoder-only toy implementations before large pretrained weights.
